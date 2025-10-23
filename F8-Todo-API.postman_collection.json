@@ -1,0 +1,33 @@
+{
+	"info": {
+		"_postman_id": "9fc963eb-23d6-47b7-bd1f-c17d03cad174",
+		"name": "F8 Todo API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49477544",
+		"_collection_link": "https://trangngocduythanhse-2403680.postman.co/workspace/Trang-Ngoc-Duy-Thanh's-Workspac~c352d149-d568-4d93-82f7-d50ce2c7222a/collection/49477544-9fc963eb-23d6-47b7-bd1f-c17d03cad174?action=share&source=collection_link&creator=49477544"
+	},
+	"item": [
+		{
+			"name": "tasks",
+			"item": [
+				{
+					"name": "Get all tasks",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{BASE_API}}/tasks",
+							"host": [
+								"{{BASE_API}}"
+							],
+							"path": [
+								"tasks"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
